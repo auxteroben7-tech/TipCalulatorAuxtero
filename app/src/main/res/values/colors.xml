@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="pink_accent">#FF4081</color>
+    <color name="gradient_red">#D32F2F</color>
+    <color name="gradient_yellow">#FFD600</color>
+    <color name="orange_mix">#FF6D00</color>
+    <color name="pure_green">#00FF00</color>
+    <color name="gradient_violet">#8F00FF</color>
+
+</resources>
